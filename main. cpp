@@ -1,0 +1,60 @@
+here#include<iostream>
+#include<math.h>
+using namespace std;
+int main (){
+	double a,b,c;
+	cout<<"Solving Quadratic equation \n          ax²+bx+c=0\n";
+	cout<<"a=  ";cin>>a;
+	cout<<"b= ";cin>>b;
+	cout<<"c=  ";cin>>c;
+	double delta=b*b-4*a*c;
+	cout<<"         ∆="<<delta<<endl;
+	//ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ
+	if (delta>0){
+		double x1=(-b-sqrt(delta))/(2*a);
+		double x2=(-b+sqrt(delta))/(2*a);
+		cout<<"Solutions:"<<endl;
+		cout<<"x¹="<<x1<<"     x²="<<x2<<endl
+	;	int choice1;
+		cout<<"1•Analysis .\n";
+		cout<<"2•ending .\n";
+		cout<<"  Enter your choice \n";					cin>>choice1;
+		switch (choice1){
+			case 1: 
+			cout <<"Analysis of this quadratic equation is :\n";
+		if (x1<0)
+			cout <<a<<"(x+"<<-x1<<")";
+		else cout<<a<<"(x-"<<x1<<")";
+		if (x2<0)
+			cout<<"(x+"<<-x2<<")\n";
+		else cout<<"(x-"<<x2<<")\n";
+	break;
+			case 2: 
+	return 0;
+			default :cout<<"Invalid choice\n";
+			}	} 
+	//ــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ
+		if (delta==0){
+			double x0=(-b/(2*a));
+		cout<<"Solution:\n";
+		cout<<"x⁰="<<x0<<endl;
+		int choice2;
+		cout<<"1•Analysis .\n";
+		cout<<"2•ending .\n";
+		cout<<"  Enter your choice \n";					cin>>choice2;
+		switch (choice2){
+			case 1:
+			cout<<"Analysis of this quadratic equation is :\n";
+			if (x0<0)
+			cout<<a<<"(x+"<<-x0<<")²\n";
+			else cout<<a<<"(x-"<<x0<<")²\n";
+			break;
+			case 2:
+		return 0;
+			default:cout<<"Invalid choice \n";
+		}  }
+	//ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــــ
+		if (delta<0){
+			cout<<"There is no solution and there is no analysis \n";}
+			
+	return 0;}
